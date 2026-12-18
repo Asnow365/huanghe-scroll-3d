@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-Hans"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九曲行 · 黄河万里图</title>
+<link rel="icon" href="data:,">
+<style>
+:root{--red:#943823;--ink:#30261c;--border:#bda98b;--paper:#f5ecda;--song:"Songti SC","STSong","Noto Serif CJK SC",serif}
+*{box-sizing:border-box}body{color:var(--ink);background:var(--paper);margin:0;font-family:var(--song)}
+main{max-width:1490px;width:91%;margin:0 auto;padding-top:28px}
+header,nav,.lead,.pair,.foot{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+header{border-bottom:1px solid var(--border);padding-bottom:17px;font:600 14px var(--song);letter-spacing:.17em}
+header>b{font-weight:500;color:#6d543b;letter-spacing:.12em}
+.seal{display:inline-block;background:var(--red);color:var(--paper);border:3px double var(--paper);outline:1px solid var(--red);padding:3px 5px 3px 7px;margin-right:15px;transform:rotate(-2deg);font:700 16px var(--song)}
+h1,h2,p,figure{margin:0}h1{font-size:clamp(38px,4.6vw,73px);letter-spacing:.14em;line-height:1.28;font-weight:800}
+.lead{margin:26px 0 23px}nav{gap:8px;justify-content:flex-start}
+button,a{border:0;cursor:pointer;text-decoration:none;font:600 15px var(--song);color:inherit;padding:0;background:none}
+nav>*,.link{display:inline-flex;border:1px solid var(--border);padding:11px 18px;align-items:center;justify-content:center;gap:6px;transition:background .2s,color .2s}
+.active,nav>*:hover,.link:hover{background:var(--red);border-color:var(--red);color:#fff3dc}
+.active:hover{background:#702414}
+#stage{background:#483a2d;position:relative;aspect-ratio:16/7}
+img,video{display:block;width:100%}#stage video{height:100%}
+#frame{position:absolute;inset:0;display:grid;place-items:center;width:100%;background:linear-gradient(transparent 56%,#170e0699)}
+.play{display:grid;place-items:center;border-radius:50%;height:clamp(56px,6vw,94px);aspect-ratio:1;border:1px solid #fffbeece;color:#fff5e2;background:#33200f91;backdrop-filter:blur(4px);font:23px Arial;padding-left:5px;transition:transform .3s}
+#frame:hover .play{transform:scale(1.11)}
+.label{position:absolute;bottom:5.6%;left:2.7%;color:#fff3db;font-size:clamp(22px,2.35vw,36px);letter-spacing:.22em;text-shadow:0 1px 10px #30261c88}
+small,.meta{font:500 14px var(--song);letter-spacing:.06em;color:#745e46}.meta{display:inline-block;letter-spacing:.14em}
+.pair{padding:19px 0 28px;border-bottom:1px solid var(--border)}
+.pair .link{padding:9px 15px;font-size:14px}
+h2{font-size:clamp(25px,2.5vw,34px);letter-spacing:.16em}
+p{line-height:1.95;font-size:17px}section{margin:40px 0}section p{margin:16px 0 24px;max-width:880px}
+#roll{overflow:auto;direction:rtl;background:#f4d5a4}#pan{width:100%;cursor:zoom-in}
+#roll.full #pan{width:max-content;cursor:zoom-out}#roll.full img{height:min(74vh,880px);width:auto}
+.foot,figcaption{font:600 17px var(--song);margin:15px 0 25px}
+figcaption{display:flex;align-items:center;gap:18px}
+figcaption i{color:var(--red);font-style:normal}
+#photos img{aspect-ratio:16/7;object-fit:cover}
+footer{margin:44px 0;color:#76604a;font-size:14px;line-height:2;border-top:1px solid var(--border);padding-top:20px}
+dialog{padding:0;border:0;max-height:none;max-width:none;width:100%;height:100dvh;background:#372c21}iframe{width:100%;height:100%;display:block;border:none}
+#close{position:absolute;left:15px;top:31%;padding:12px;background:#281e12cd;color:#fff6e0;writing-mode:vertical-rl;letter-spacing:.1em}
+#msg{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);text-align:center;min-width:min(300px,92vw);padding:15px 19px;background:#372c21ef;color:white;box-shadow:0 4px 25px #221a1230}
+[hidden]{display:none!important}
+@media(max-width:700px){main{width:92%;padding-top:18px}header{font-size:12px;letter-spacing:.07em}header>b{font-size:11px}.seal{font-size:13px;margin-right:7px}h1{font-size:36px}.lead{margin:19px 0 15px}
+nav{gap:5px}nav>*,.link,.pair .link{font-size:13px;padding:9px 10px}
+.label{font-size:16px;bottom:8%;left:5%}.play{height:46px;font-size:17px}
+small,.meta{font-size:12px}section{margin:24px 0}p{font-size:15px}section p{margin:10px 0 15px}
+.pair{padding:13px 0 18px;gap:10px}figcaption,.foot{font-size:15px;gap:10px;margin:10px 0 24px}}
+#map img{margin-top:1.25rem}
+#roll{overscroll-behavior-inline:contain}
+#pan{display:block}
+#roll.full #pan img{height:clamp(370px,67vh,920px);max-width:none}
+button:focus-visible,a:focus-visible{outline:2px solid #a64d32;outline-offset:2px}
+#stage video{object-fit:cover}
+.foot small{line-height:1.7}
+</style></head>
+<body><main>
+<header><div><span class="seal">卷七</span>中国古画三维长卷</div><b>黄河　／　今河与故道</b></header>
+<div class="lead"><h1>黄河万里图</h1><nav><a class="active" href="Huanghe.html">入画游览　↗</a><a href="Huanghe.glb" download>三维模型 GLB</a><a href="https://github.com/Asnow365/huanghe-scroll-3d/archive/refs/heads/main.zip">完整工程 ZIP ↓</a></nav></div>
+<div id="stage"><video playsinline preload="none" poster="media/First.jpg" src="Huanghe.mp4"></video><button id="frame" aria-label="播放九曲行"><span class="play">▶</span><span class="label">九曲行</span></button></div>
+<div class="pair"><span class="meta">青绿山水　／　36 秒　·　立体声</span><a class="link" download href="Huanghe.mp4">原画质 MP4　↓</a></div>
+<section><h2>沿故道，逆流展卷</h2>
+<p>从右端的黄海旧河口出发，过清口，出徐州。一路向西，到开封时，留意河面向北伸出的那一笔。它通往今天的渤海口。沿着旧卷继续西行，越过潼关，青山夹岸处便是龙门。</p>
+<div id="roll"><button id="pan" aria-label="放大或缩小故道长卷" aria-expanded="false"><img alt="清代黄河故道，右起海口，左至龙门" src="media/Scroll.jpg"></button></div>
+<div class="foot"><small>点击放大，从右向左看　·　46,080 × 3,200</small><nav><a download href="Huanghe-Scroll.jpg">下载全卷</a><a download href="media/Wharf.jpg">开封舟市近卷</a></nav></div>
+</section>
+<section id="photos"><div class="foot"><h2>沿岸拾景</h2><button class="link" id="wake">播放四幅动图</button></div>
+<figure><img id="Lanzhou" src="media/Lanzhou.jpg" loading="lazy" alt="兰州水车与羊皮筏"><figcaption><i>壹</i>白塔水车　<small>木斗轮番入水，筏工执桨渡河</small></figcaption></figure>
+<figure><img id="Fall" src="media/Fall.jpg" loading="lazy" alt="壶口飞瀑"><figcaption><i>贰</i>壶口惊雷　<small>河水从两壁间直落石槽</small></figcaption></figure>
+<figure><img id="Dusk" src="media/Dusk.jpg" loading="lazy" alt="夕照鹳雀楼"><figcaption><i>叁</i>蒲州晚照　<small>西日低垂，鹳雀楼下渐起灯火</small></figcaption></figure>
+<figure><img id="Lights" src="media/Lights.jpg" loading="lazy" alt="开封月下船影"><figcaption><i>肆</i>开封月渡　<small>看铁塔旁一片月光落上帆樯</small></figcaption></figure>
+</section>
+<section id="map"><h2>一河，两处入海</h2><p>清初黄河经苏北入黄海。1855 年，铜瓦厢决口，河水转向东北。这里把两个时代的水道画在一起。进入游览，点「看故道」切换至古画路线，点「全境」在图中选取地名。</p>
+<a href="Huanghe-Atlas.jpg"><img src="media/Atlas.jpg" alt="青海源区至山东渤海口与苏北旧河口的全境俯瞰图，北在上方" loading="lazy"></a>
+</section>
+<footer>取意纽约大都会艺术博物馆藏清代佚名《黄河万里图》。源区、兰州、壶口与山东河道为延展取景。地形依据现代高程和水系重绘，历史河道为示意。<br><a href="https://github.com/Asnow365/huanghe-scroll-3d">工程与资料 ↗</a>　·　<a href="https://www.metmuseum.org/art/collection/search/73299">馆藏原卷 ↗</a></footer></main>
+<script>
+const $=s=>document.querySelector(s),v=$('video');
+function movie(){
+  $('#frame').hidden=true;v.controls=true;
+  v.play().catch(()=>{if(v.paused&&v.currentTime===0)$('#frame').hidden=false});
+}
+$('#frame').onclick=movie;
+$('#pan').onclick=()=>{
+ const roll=$('#roll'),large=roll.classList.toggle('full');
+ $('#pan').setAttribute('aria-expanded',String(large));
+ $('#pan img').src=large?'Huanghe-Scroll.jpg':'media/Scroll.jpg';
+ roll.scrollLeft=0;
+};
+$('#roll').addEventListener('wheel',e=>{
+ const r=$('#roll');if(!r.classList.contains('full')||Math.abs(e.deltaX)>Math.abs(e.deltaY))return;
+ const v=r.scrollLeft;r.scrollLeft-=e.deltaY;if(r.scrollLeft!==v)e.preventDefault();
+},{passive:false});
+let moving=false;
+$('#wake').onclick=()=>{
+ moving=!moving;
+ for(const f of document.querySelectorAll('#photos img'))f.src='media/'+f.id+(moving?'.webp':'.jpg');
+ $('#wake').textContent=moving?'返回静帧':'播放四幅动图';
+};
+if(new URLSearchParams(location.search).get('view')==='movie')movie();
+</script></body></html>
